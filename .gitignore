@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 大文件 / 依赖包（不要提交到 GitHub）
+*.whl
+
+# 模型、数据目录（体积大）
+models/
+data/
+Merged_data/
+fc_data/
+nltk_data/
+nltk_offline/
+log/
+
+# 模型与数据文件
+*.pth
+*.pt
+*.npy
+*.pickle
+*.pkl
+code/data/
+code/*/model.pth
+code/*/factuals_counterfactuals.csv
+
+# 系统/编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
