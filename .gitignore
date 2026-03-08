@@ -10,19 +10,29 @@ env/
 .coverage
 htmlcov/
 
-# 大文件 / 依赖包（不要提交到 GitHub）
+# 大文件 / 依赖包
 *.whl
 
-# 模型、数据目录（体积大）
+# 模型与数据（避免仓库过大）
+*.pth
+*.pt
+*.npy
+*.pickle
+*.pkl
+code/data/
+code/*/model.pth
+code/*/factuals_counterfactuals.csv
 models/
+
+# 大型数据目录（不要提交到 Git）
 data/
-Merged_data/
 fc_data/
+Merged_data/
 nltk_data/
 nltk_offline/
 log/
 
-# 模型与数据文件
+# 模型与数据（体积大，不要提交）
 *.pth
 *.pt
 *.npy
